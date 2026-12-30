@@ -27,6 +27,12 @@
 | [`project-audit`](project-audit/SKILL.md) | 证据驱动的只读项目质量审查，覆盖功能、可靠性、性能、安全、架构、UX、兼容性、可维护性与测试等维度 |
 | [`vscode-copilot-purge`](vscode-copilot-purge/SKILL.md) | VS Code 中 GitHub Copilot 的彻底清除与防复活：组件清单、配置与数据清理、更新禁用与验证 |
 
+### 编辑器插件开发
+
+| Skill | 用途 |
+| --- | --- |
+| [`winc-plugin-dev`](winc-plugin-dev/SKILL.md) | Winc 编辑器插件开发：`plugin.json` 清单、声明式贡献点（commands/settings/languages 等）、代码插件主进程 JSON-RPC 协议与页面节点、`winc plugin` CLI、打包与 Registry 发布 |
+
 ## 目录结构
 
 ```text
@@ -36,12 +42,13 @@
 └── templates/            # 报告模板等交付模板（可选）
 ```
 
-当前仓库共 13 个 Skill，其中：
+当前仓库共 14 个 Skill，其中：
 
 - `project-audit` 附带 `references/PYTHON.md`、`references/PYSIDE6.md`、`references/CLI.md` 与报告模板，详见 [`project-audit/README.md`](project-audit/README.md)。
 - `clashverge-config`、`egern-config`、`loon-config`、`shadowrocket-config`、`stash-config`、`surge-config` 各含对应客户端的分主题参考文档。
 - `codex-config` 附带配置键、权限模式、hooks/插件与 daemon/RPC 验证参考文档。
 - `magpie-plugin-development` 附带包结构与运行、供应商与模型、登录与请求、用量/签到/卡片操作、网关钩子与中间件、工具/Agent/页面、测试与发布共 7 份分主题参考文档。
+- `winc-plugin-dev` 附带清单字段、声明式贡献点、代码插件协议与 CLI/发布四份参考文档。
 
 ## 使用方式
 
